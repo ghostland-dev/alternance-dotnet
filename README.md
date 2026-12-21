@@ -6,11 +6,11 @@
 
 - C# / ASP.NET back-end
 
-## Tech Stack
+## Tech stack
 
 - C# / .NET
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/alternance-dotnet.git
@@ -21,7 +21,8 @@ dotnet run
 
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
